@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const msg = encodeURIComponent(
             `Olá! Sou ${name}. Tenho interesse em: ${service}. Telefone: ${phone}. Valor estimado: R$ ${value || 'a definir'}.`
         );
-        window.open(`https://www.grupoarecomais.com.br`, '_blank');
+        window.open(`https://wa.me/5511995076662?text=${msg}`, '_blank');
     });
 
     /* ----- FORM RIPPLE EFFECT ----- */
