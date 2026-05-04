@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Areco+ Open Bank | Soluções Financeiras Premium</title>
+    <meta name="description" content="Areco+ Open Bank – Soluções financeiras exclusivas em consórcio, cartas contempladas, financiamento e empréstimo com garantia. Assessoria de elite para seu patrimônio.">
+    <meta property="og:title" content="Areco+ Open Bank | Soluções Financeiras Premium">
+    <meta property="og:description" content="Transformamos crédito em liberdade. Consórcio, cartas contempladas, financiamento e empréstimo com assessoria de elite.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.grupoarecomais.com.br">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <svg class="preloader-logo" viewBox="0 0 300 80" fill="none">
+                <text x="150" y="42" text-anchor="middle" class="logo-text-main">Areco</text>
+                <text x="225" y="24" class="logo-text-plus">+</text>
+                <text x="150" y="68" text-anchor="middle" class="logo-text-sub">OPEN BANKING</text>
+            </svg>
+            <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+        </div>
+        <button id="skip-preloader" aria-label="Pular animação de carregamento">Pular</button>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-outer"></div>
+    <div id="cursor-inner"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Header -->
+    <header id="main-header">
+        <nav class="header-nav">
+            <a href="https://www.grupoarecomais.com.br" class="header-logo" aria-label="Areco+ Open Bank">
+                <svg viewBox="0 0 200 55" fill="none">
+                    <text x="5" y="32" class="logo-nav-main">Areco</text>
+                    <text x="148" y="18" class="logo-nav-plus">+</text>
+                    <text x="5" y="48" class="logo-nav-sub">OPEN BANKING</text>
+                </svg>
+            </a>
+            <div class="header-links">
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <a href="https://www.grupoarecomais.com.br" class="btn-cta-header" aria-label="Simular agora">
+                    <span>SIMULAR AGORA</span>
+                    <div class="btn-glow"></div>
+                </a>
+            </div>
+            <button id="mobile-menu-toggle" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu">
+        <a href="#servicos" class="mobile-nav-link">Serviços</a>
+        <a href="#sobre" class="mobile-nav-link">Sobre</a>
+        <a href="#contato" class="mobile-nav-link">Contato</a>
+        <a href="https://www.grupoarecomais.com.br" class="btn-cta-mobile">SIMULAR AGORA</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient"></div>
+        <div class="hero-lines">
+            <div class="geo-line gl-1"></div>
+            <div class="geo-line gl-2"></div>
+            <div class="geo-line gl-3"></div>
+            <div class="geo-line gl-4"></div>
+        </div>
+        <div class="hero-content">
+            <h1 id="hero-title">
+                <span class="title-line" data-text="O Poder de Realizar."></span>
+                <span class="title-line tl-2" data-text="A Segurança de um Open Bank."></span>
+            </h1>
+            <h2 class="hero-subtitle" data-animate="fade-up">
+                Transformamos crédito em liberdade. Consórcio, cartas contempladas, financiamento e empréstimo com garantia – tudo com assessoria de elite.
+            </h2>
+        </div>
+        <div class="scroll-indicator" data-animate="fade-in">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Role para explorar</span>
+        </div>
+    </section>
+
+    <!-- Authority Section -->
+    <section id="sobre" class="section">
+        <div class="gold-divider"></div>
+        <div class="container sobre-grid">
+            <div class="sobre-text" data-animate="fade-right">
+                <span class="section-tag">O QUE NOS MOVE</span>
+                <h2 class="section-title">O Crédito Como<br>Ferramenta de <em>Poder.</em></h2>
+                <p class="sobre-desc">A Areco+ Open Bank não é apenas uma intermediária financeira. Somos uma parceira estratégica que desbloqueia o verdadeiro potencial do seu patrimônio. Nosso trabalho é ofertar oportunidades de crédito exclusivas aos nossos clientes, com a solidez e a confiança de quem entende o mercado.</p>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <div class="stat-value"><span class="stat-prefix">+R$</span><span class="stat-number" data-target="50">0</span><span class="stat-suffix">Mi</span></div>
+                        <span class="stat-label">Liberados</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value"><span class="stat-number" data-target="350">0</span><span class="stat-suffix">+</span></div>
+                        <span class="stat-label">Cartas Contempladas</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value"><span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span></div>
+                        <span class="stat-label">Satisfação</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sobre-visual" data-animate="fade-left">
+                <div class="about-image-container">
+                    <img src="assets/about_img.png" alt="Luxo e patrimônio Areco+" class="about-img">
+                    <div class="about-img-glare"></div>
+                    <div class="orbit-icon oi-1">🏠</div>
+                    <div class="orbit-icon oi-2">🚗</div>
+                    <div class="orbit-icon oi-3">💰</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="section section-alt">
+        <div class="gold-divider"></div>
+        <div class="container">
+            <span class="section-tag center" data-animate="fade-up">NOSSO PORTFÓLIO</span>
+            <h2 class="section-title center" data-animate="fade-up">Soluções Financeiras <em>Exclusivas.</em></h2>
+            <div class="services-grid">
+                <div class="service-card" data-animate="fade-up" data-delay="0">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><path d="M24 4L4 24l20 20 20-20z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M24 12L12 24l12 12 12-12z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+                    <h3 class="card-title">Consórcio Inteligente</h3>
+                    <p class="card-desc">Planejamento de consórcio com as melhores taxas do mercado. Realize seu sonho com disciplina e inteligência.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Consórcio">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="100">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><rect x="6" y="12" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 20h36M16 28h8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="36" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M34 8l1.5 1.5L38 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+                    <h3 class="card-title">Cartas Contempladas</h3>
+                    <p class="card-desc">Acesso imediato a cartas contempladas. Agilidade para quem não quer esperar.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Cartas">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="200">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><path d="M14 18l-8 6 8 6M34 18l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 32l8-16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+                    <h3 class="card-title">Compra de Cartas</h3>
+                    <p class="card-desc">Liquidez imediata. Compramos sua carta contemplada ou em andamento com avaliação justa e pagamento ágil.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Compra">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><circle cx="14" cy="34" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="36" cy="34" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M19 34h12M9 34H6v-8l6-8h14l8 8v8h-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+                    <h3 class="card-title">Financiamento de Veículos</h3>
+                    <p class="card-desc">Taxas personalizadas para aquisição de veículos leves e pesados. Do sonho à garagem.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Veículos">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="400">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><path d="M8 42V18l16-12 16 12v24H8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><rect x="18" y="28" width="12" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+                    <h3 class="card-title">Financiamento Imobiliário</h3>
+                    <p class="card-desc">Realize o investimento de uma vida. Condições especiais para imóveis residenciais e comerciais.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Imóvel">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="500">
+                    <div class="card-icon"><svg viewBox="0 0 48 48" width="48" height="48"><path d="M24 4C14 4 8 12 8 20c0 10 16 24 16 24s16-14 16-24c0-8-6-16-16-16z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 20l4 4 8-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3 class="card-title">Empréstimo com Garantia</h3>
+                    <p class="card-desc">Consiga taxas mínimas usando seu imóvel ou veículo como garantia. Crédito inteligente e seguro.</p>
+                    <a href="https://www.grupoarecomais.com.br" class="card-link" aria-label="Simular Empréstimo">Simular →</a>
+                    <div class="card-glare"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials -->
+    <section id="diferenciais" class="section">
+        <div class="diferenciais-bg"></div>
+        <div class="diferenciais-overlay"></div>
+        <div class="gold-divider"></div>
+        <div class="container">
+            <span class="section-tag center" data-animate="fade-up">EXCELÊNCIA</span>
+            <h2 class="section-title center" data-animate="fade-up">Por Que a <em>Areco+?</em></h2>
+            <div class="timeline">
+                <div class="timeline-line"><div class="timeline-line-fill"></div></div>
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Assessoria Personalizada White Glove</h3>
+                        <p>Atendimento exclusivo e dedicado para cada cliente. Seu patrimônio merece atenção individual.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Processo 100% Transparente e Digital</h3>
+                        <p>Tecnologia de ponta aliada à total transparência em cada etapa do seu crédito.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Velocidade de Aprovação e Liquidação</h3>
+                        <p>Agilidade incomparável. Seu tempo é valioso e nós respeitamos cada segundo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Parceria com os Maiores Bancos</h3>
+                        <p>Conexões estratégicas com as maiores instituições financeiras do Brasil.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="depoimentos" class="section section-alt">
+        <div class="gold-divider"></div>
+        <div class="container">
+            <span class="section-tag center" data-animate="fade-up">DEPOIMENTOS</span>
+            <h2 class="section-title center" data-animate="fade-up">O Que Dizem Nossos <em>Clientes.</em></h2>
+            <div class="testimonials-wrapper" data-animate="fade-up">
+                <div class="testimonials-track">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">A Areco+ transformou minha visão sobre crédito. Com a carta contemplada, realizei o sonho do imóvel próprio em tempo recorde. Atendimento impecável.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info"><strong>Carlos M.</strong><span>São Paulo, SP</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Profissionalismo e transparência do início ao fim. Consegui as melhores taxas para o financiamento do meu veículo. Recomendo de olhos fechados.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info"><strong>Fernanda R.</strong><span>Campinas, SP</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-quote">"</div>
+                        <p class="testimonial-text">Utilizei o empréstimo com garantia para expandir minha empresa. A assessoria foi excepcional e as condições superaram todas as expectativas.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info"><strong>Roberto S.</strong><span>Rio de Janeiro, RJ</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <button class="dot active" data-index="0" aria-label="Depoimento 1"></button>
+                    <button class="dot" data-index="1" aria-label="Depoimento 2"></button>
+                    <button class="dot" data-index="2" aria-label="Depoimento 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section id="contato" class="section section-cta">
+        <div class="gold-divider"></div>
+        <div class="container">
+            <div class="cta-wrapper" data-animate="fade-up">
+                <span class="section-tag center">COMECE AGORA</span>
+                <h2 class="section-title center">Leve Suas Finanças ao<br><em>Próximo Nível.</em></h2>
+                <form id="contact-form" class="elite-form">
+                    <div class="form-group">
+                        <input type="text" id="form-name" name="name" required autocomplete="name" placeholder=" ">
+                        <label for="form-name">Seu Nome</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="form-phone" name="phone" required autocomplete="tel" placeholder=" ">
+                        <label for="form-phone">Telefone / WhatsApp</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <select id="form-service" name="service" required>
+                            <option value="" disabled selected></option>
+                            <option value="consorcio">Consórcio Inteligente</option>
+                            <option value="cartas">Cartas Contempladas</option>
+                            <option value="compra">Compra de Cartas</option>
+                            <option value="veiculos">Financiamento de Veículos</option>
+                            <option value="imobiliario">Financiamento Imobiliário</option>
+                            <option value="garantia">Empréstimo com Garantia</option>
+                        </select>
+                        <label for="form-service">Serviço de Interesse</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="form-value" name="value" placeholder=" ">
+                        <label for="form-value">Valor Estimado (R$)</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="btn-submit" aria-label="Iniciar simulação">
+                        <span>INICIAR SIMULAÇÃO</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+        <div class="footer-gold-line"></div>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <svg viewBox="0 0 200 55" fill="none" class="footer-logo">
+                    <text x="5" y="32" class="logo-nav-main">Areco</text>
+                    <text x="148" y="18" class="logo-nav-plus">+</text>
+                    <text x="5" y="48" class="logo-nav-sub">OPEN BANKING</text>
+                </svg>
+                <p>Crédito consciente é a base do nosso negócio.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="#hero">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <a href="https://www.grupoarecomais.com.br">Consórcio</a>
+                <a href="https://www.grupoarecomais.com.br">Cartas Contempladas</a>
+                <a href="https://www.grupoarecomais.com.br">Financiamento</a>
+                <a href="https://www.grupoarecomais.com.br">Empréstimo</a>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-icons">
+                    <a href="https://www.grupoarecomais.com.br" aria-label="Instagram" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="https://www.grupoarecomais.com.br" aria-label="Facebook" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="https://www.grupoarecomais.com.br" aria-label="LinkedIn" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Areco+ Open Bank &copy; 2024. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://www.grupoarecomais.com.br" target="_blank" id="whatsapp-float" aria-label="Contato via WhatsApp" class="whatsapp-btn">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16.004 0C7.176 0 .002 7.174.002 16c0 2.822.736 5.584 2.137 8.012L.014 32l8.2-2.148A15.92 15.92 0 0016.004 32C24.832 32 32 24.826 32 16S24.832 0 16.004 0zm0 29.19a13.17 13.17 0 01-6.716-1.84l-.48-.288-4.984 1.308 1.33-4.862-.314-.498A13.13 13.13 0 012.81 16c0-7.27 5.916-13.188 13.194-13.188S29.19 8.73 29.19 16c0 7.272-5.908 13.19-13.186 13.19zm7.228-9.876c-.396-.198-2.344-1.156-2.708-1.29-.364-.132-.628-.198-.892.198s-1.024 1.29-1.256 1.556c-.23.264-.462.296-.858.1-.396-.198-1.672-.616-3.186-1.966-1.178-1.05-1.974-2.348-2.204-2.744-.232-.396-.026-.61.174-.808.178-.178.396-.462.594-.694.198-.23.264-.396.396-.66.132-.264.066-.496-.034-.694-.1-.198-.892-2.15-1.222-2.942-.322-.772-.65-.668-.892-.68l-.76-.014a1.46 1.46 0 00-1.058.496c-.364.396-1.388 1.356-1.388 3.306s1.42 3.834 1.618 4.098c.198.264 2.796 4.27 6.776 5.988.946.41 1.686.654 2.262.838.952.302 1.818.26 2.502.158.764-.114 2.344-.958 2.674-1.884.33-.926.33-1.72.23-1.884-.098-.166-.362-.264-.758-.462z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
